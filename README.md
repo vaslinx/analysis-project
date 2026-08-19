@@ -2,11 +2,12 @@
 
 ## About project
 This project demonstrates data cleaning, visualization, and statistical analysis using a sample NHANES dataset. 
-Dataset
-Source: NHANES — National Health and Nutrition Examination Survey
-Publisher: Centers for Disease Control and Prevention (CDC), USA
-Description: Official U.S. population data on health, nutrition, and body measurements
-License: Public Domain
+
+## Dataset
+* **Source**: NHANES — National Health and Nutrition Examination Survey
+* **Publisher**: Centers for Disease Control and Prevention (CDC), USA
+* **Description**: Official U.S. population data on health, nutrition, and body measurements
+* **License**: Public Domain
 
 ## Project structure
 * analysis.py
