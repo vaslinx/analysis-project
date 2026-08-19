@@ -24,6 +24,10 @@ This project demonstrates data cleaning, visualization, and statistical analysis
 * Building visualizations (histograms, boxplots, heatmaps)
 * Correlation analysis
 
+## Key Findings
+**Correlation Heatmap**:
+The correlation matrix shows a strong positive relationship between Weight and BMI (r = 0.95) and between Height and Weight (r = 0.94). The unexpectedly high BMI-Height correlation (r = 0.82) is explained by the fact that taller participants in this sample also tend to weigh more — weight overrides the effect of height in the BMI formula. Age shows a moderate correlation with BMI (r = 0.62), suggesting a tendency for BMI to increase with age.
+
 ## Conclusion 
 The analysis reveals several patterns: BMI is highest in the 41-60 age group (aout 25, at the upper boundary of normal) and lowest in children (about 18). According to the heatmap, BMI is most strongly driven by weight (r = 0.95). The unexpectedly high correlation between BMI and height (r = 0.82) is likely explained by the fact that taller participants in this sample also tend to weigh more - meaning weight overrides the effect of height in the BMI formula. Males show slightly higher BMI than females, with greater spread in values. However, drawing global conclusions about the causes of these differences is difficult - the sample size is too small for confident generalizations.
 
